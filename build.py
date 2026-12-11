@@ -47,7 +47,7 @@ person = {
     "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Université Paris-Panthéon-Assas", "url": "https://www.u-paris2.fr/"},
         {"@type": "CollegeOrUniversity", "name": "UCLouvain", "url": "https://uclouvain.be/"},
-        {"@type": "CollegeOrUniversity", "name": "SKEMA Business School", "description": "Visiting scholar"},
+        {"@type": "CollegeOrUniversity", "name": "SKEMA Business School", "description": "Visiting PhD scholar"},
     ],
     "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "KU Leuven"},
