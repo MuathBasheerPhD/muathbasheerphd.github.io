@@ -188,6 +188,8 @@ urls = ''.join(
     for p in INDEXED.values())
 for essay in sorted((ROOT / 'writing').glob('*.html')):
     urls += f'<url><loc>{URL}writing/{essay.name}</loc><lastmod>{TODAY}</lastmod></url>\n'
+for essay in sorted((ROOT / 'writing' / 'ar').glob('*.html')):
+    urls += f'<url><loc>{URL}writing/ar/{essay.name}</loc><lastmod>{TODAY}</lastmod></url>\n'
 (ROOT / 'sitemap.xml').write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
