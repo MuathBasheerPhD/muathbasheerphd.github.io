@@ -7,13 +7,14 @@
 - Position: doctoral researcher, Université Paris-Panthéon-Assas and UCLouvain
 - Thesis: Contracts, Biases, and Algorithms: Behavioral Supply Chain Contracting under AI-Assisted Decision Making
 - Research areas: behavioural operations, supply chain contracting, game theory, human-AI decision making, agri-food value chains in Jordan
-- Education: master's degrees from KU Leuven and UCLouvain; bachelor's in logistics sciences, German Jordanian University
+- Education: M.Sc. Business Engineering, KU Leuven (2025); M.Sc. Industrial Engineering, UCLouvain (2024); B.Sc. Logistics Sciences, German Jordanian University, first-class honours
+- Scholarships: France Excellence PhD scholarship (2025); DAAD scholarship (2019)
 - Languages: Arabic, English, French
 - Based in: Paris, with work in Brussels and Amman
 - Contact: Muath.Basheer@assas-universite.org
 
 ## Pages
-- [Home (English)](https://muathbasheer.com/): biography, affiliations, research, talks, practice, writing
+- [Home (English)](https://muathbasheer.com/): biography, affiliations, degrees, honours, talks, practice, research, writing
 - [Accueil (français)](https://muathbasheer.com/fr/)
 - [الصفحة الرئيسية (العربية)](https://muathbasheer.com/ar/)
 - [The first no](https://muathbasheer.com/writing/the-first-no.html): essay on why guests refuse food they want
