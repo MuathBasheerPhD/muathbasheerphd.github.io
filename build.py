@@ -11,6 +11,8 @@ SRC = pathlib.Path('/home/claude/khalidi/index.html')
 URL = 'https://muathbasheer.com/'
 TODAY = datetime.date.today().isoformat()
 PATHS = {'en': '', 'fr': 'fr/', 'ar': 'ar/'}
+# French stays on the site but out of search, so French-language Google shows the English page.
+INDEXED = {'en': '', 'ar': 'ar/'}
 
 META = {
     'en': dict(
@@ -53,6 +55,9 @@ person = {
         {"@type": "CollegeOrUniversity", "name": "KU Leuven"},
         {"@type": "CollegeOrUniversity", "name": "UCLouvain"},
     ],
+    "worksFor": {"@type": "Organization", "name": "ZooNexa", "url": "https://zoonexa.com",
+                 "description": "Livestock and poultry technology for farms in the Middle East and North Africa",
+                 "sameAs": "https://www.linkedin.com/company/zoonexa-mena"},
     "award": ["France Excellence PhD scholarship (2025)", "DAAD scholarship (2019)"],
     "nationality": {"@type": "Country", "name": "Jordan"},
     "knowsLanguage": ["ar", "en", "fr"],
@@ -101,7 +106,7 @@ csp = ("default-src 'self'; script-src 'self' 'unsafe-inline'; "
 
 
 def alternates():
-    out = [f'<link rel="alternate" hreflang="{l}" href="{URL}{p}">' for l, p in PATHS.items()]
+    out = [f'<link rel="alternate" hreflang="{l}" href="{URL}{p}">' for l, p in INDEXED.items()]
     out.append(f'<link rel="alternate" hreflang="x-default" href="{URL}">')
     return '\n'.join(out)
 
@@ -144,11 +149,11 @@ for lang, sub in PATHS.items():
     head = head.replace('<title>Muath E. Basheer</title>', f'<title>{m["title"]}</title>')
     extra = f'''<link rel="preload" as="image" href="/img/muath-basheer.jpg" fetchpriority="high">
 <link rel="canonical" href="{page_url}">
-{alternates()}
+{alternates() if lang in INDEXED else ''}
 <meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="author" content="Muath E. Basheer">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="{'index, follow, max-image-preview:large' if lang in INDEXED else 'noindex, follow'}">
 <meta property="og:site_name" content="Muath E. Basheer">
 <meta property="og:title" content="{m["title"]}">
 <meta property="og:description" content="{m["desc"]}">
@@ -176,11 +181,11 @@ for lang, sub in PATHS.items():
     out.write_text(html)
     print(lang, out, len(html), 'chars; lang ok:', f'lang="{lang}"' in html[:300])
 
-alt_xml = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}{p}"/>' for l, p in PATHS.items())
+alt_xml = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}{p}"/>' for l, p in INDEXED.items())
 urls = ''.join(
     f'<url><loc>{URL}{p}</loc><lastmod>{TODAY}</lastmod>{alt_xml}'
     f'<image:image><image:loc>{URL}img/muath-basheer.jpg</image:loc></image:image></url>\n'
-    for p in PATHS.values())
+    for p in INDEXED.values())
 for essay in sorted((ROOT / 'writing').glob('*.html')):
     urls += f'<url><loc>{URL}writing/{essay.name}</loc><lastmod>{TODAY}</lastmod></url>\n'
 (ROOT / 'sitemap.xml').write_text(
