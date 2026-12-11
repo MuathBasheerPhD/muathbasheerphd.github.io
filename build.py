@@ -52,10 +52,9 @@ person = {
     "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "KU Leuven"},
         {"@type": "CollegeOrUniversity", "name": "UCLouvain"},
-        {"@type": "CollegeOrUniversity", "name": "German Jordanian University"},
     ],
     "award": ["France Excellence PhD scholarship (2025)", "DAAD scholarship (2019)",
-              "First-class honours, B.Sc. Logistics Sciences, German Jordanian University"],
+              "First-class honours, B.Sc. Logistics Sciences"],
     "nationality": {"@type": "Country", "name": "Jordan"},
     "knowsLanguage": ["ar", "en", "fr"],
     "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-0266-1091"},
