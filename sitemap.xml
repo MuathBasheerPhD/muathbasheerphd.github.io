@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://muathbasheer.com/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <image:image><image:loc>https://muathbasheer.com/img/muath-basheer.jpg</image:loc></image:image>
-  </url>
-  <url><loc>https://muathbasheer.com/writing/the-first-no.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://muathbasheer.com/writing/a-bet-and-a-verdict.html</loc><lastmod>2026-12-11</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://muathbasheer.com/</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://muathbasheer.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://muathbasheer.com/fr/"/><xhtml:link rel="alternate" hreflang="ar" href="https://muathbasheer.com/ar/"/><image:image><image:loc>https://muathbasheer.com/img/muath-basheer.jpg</image:loc></image:image></url>
+<url><loc>https://muathbasheer.com/fr/</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://muathbasheer.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://muathbasheer.com/fr/"/><xhtml:link rel="alternate" hreflang="ar" href="https://muathbasheer.com/ar/"/><image:image><image:loc>https://muathbasheer.com/img/muath-basheer.jpg</image:loc></image:image></url>
+<url><loc>https://muathbasheer.com/ar/</loc><lastmod>2026-12-11</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://muathbasheer.com/"/><xhtml:link rel="alternate" hreflang="fr" href="https://muathbasheer.com/fr/"/><xhtml:link rel="alternate" hreflang="ar" href="https://muathbasheer.com/ar/"/><image:image><image:loc>https://muathbasheer.com/img/muath-basheer.jpg</image:loc></image:image></url>
+<url><loc>https://muathbasheer.com/writing/a-bet-and-a-verdict.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://muathbasheer.com/writing/the-first-no.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
