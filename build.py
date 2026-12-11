@@ -127,7 +127,7 @@ head0 = absolutise(head0).replace('<style>', '<style>\nimg{max-width:100%}[hidde
 body0 = absolutise(body0).replace('/img/portrait_hero.jpg', '/img/muath-basheer.jpg')
 
 # Language comes from the page URL; the switch moves to that language's URL.
-STORED = "try{const s=localStorage.getItem('mb-lang');if(T[s])L=s}catch(e){}"
+STORED = "/*lang-boot*/"  # source always opens in English; the built pages take language from the URL
 assert STORED in body0, 'language bootstrap changed in source'
 body0 = body0.replace(STORED, "{const P=document.documentElement.dataset.page;if(T[P])L=P}")
 CLICK = "b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('mb-lang',L)}catch(e){}render()}"
