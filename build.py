@@ -14,7 +14,7 @@ PATHS = {'en': '', 'fr': 'fr/', 'ar': 'ar/'}
 
 META = {
     'en': dict(
-        title='Muath E. Basheer · Behavioural decision science researcher',
+        title='Muath E. Basheer · Behavioural Decision Science Researcher',
         desc='Muath E. Basheer (معاذ بشير), doctoral researcher at Université Paris-Panthéon-Assas '
              'and UCLouvain, studies supply chain contracts, bias and algorithms.',
         locale='en_GB', alt='Portrait of Muath E. Basheer'),
