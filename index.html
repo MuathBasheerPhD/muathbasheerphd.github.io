@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Muath E. Basheer</title>
+<meta name="description" content="Muath E. Basheer, researcher at Université Paris-Panthéon-Assas and UCLouvain, works on how people decide inside supply chains, with field work in Jordan.">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+img{max-width:100%}[hidden]{display:none!important}
+/* VOICE everyday-personal, quietly formal: a scholar's biography read like a book
+   IDEA the printed memoir of an Arab scientist: lecture film, wide margins, Garamond, a calligraphic signature
+   PICTURE full-height studio portrait on the left of an ivory opening panel; one colour photo inside the biography; two lecture clips in Talks
+   COLOUR white page, ink #2b2b2b, deep green #1f5e52 for links and the calligraphy, a thin gold #a88a4e for ornament only
+   TYPE EB Garamond text and lead, Jost letter-spaced capitals for navigation and labels, Amiri for Arabic text, Aref Ruqaa for the Arabic name
+   LAYOUT laptop: portrait panel and ivory text panel, then side menu and book column; phone: bar with menu, portrait, text, one column */
+:root{color-scheme:light;--bg:#ffffff;--ink:#2b2b2b;--soft:#6d6a64;--rule:#e6e2da;--green:#1f5e52;--gold:#a88a4e;--serif:"EB Garamond",Garamond,Georgia,serif;--caps:"Jost",system-ui,sans-serif;--ar:"Amiri","Noto Naskh Arabic",serif;--ruqaa:"Aref Ruqaa","Amiri",serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 var(--serif);overflow-x:clip}
+:root[lang=ar] body{font:20px/1.95 var(--ar)}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;align-items:flex-start;line-height:1;color:var(--ink)}
+.brand .b-ar{font:700 27px/1.15 var(--ar);color:var(--green)}
+.brand .b-en{font:500 10.5px/1.2 var(--caps);letter-spacing:.32em;text-transform:uppercase;margin-top:4px}
+.brand img{width:38px;height:38px;display:block}
+.brand:hover{text-decoration:none}
+
+nav.top{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;font:500 12.5px/1.4 var(--caps);letter-spacing:.16em;text-transform:uppercase}
+nav.top a{color:var(--ink)}
+:root[lang=ar] nav.top,:root[lang=ar] .side a{font-family:var(--ar);letter-spacing:0;font-size:16px;text-transform:none}
+.contact{border:1px solid var(--ink);border-radius:999px;padding:8px 16px}
+.lang{display:flex;gap:2px}
+.lang button{all:unset;cursor:pointer;padding:6px 8px;font:500 12.5px var(--caps);letter-spacing:.12em;color:var(--soft);min-height:32px}
+.lang button[data-l=ar]{font:700 15px var(--ar);letter-spacing:0}
+.lang button[aria-pressed=true]{color:var(--green);text-decoration:underline;text-underline-offset:5px}
+.lang button:focus-visible{outline:1px solid var(--green)}
+.worked{overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-areas:"img head" "img text";grid-template-rows:auto 1fr;background:#f6f2ea;min-height:min(90vh,780px)}
+.hero-img{grid-area:img;margin:0;background:#141414}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+header.hero-head{grid-area:head;justify-content:flex-end;padding:20px clamp(20px,4vw,56px)}
+.hero-head .brand{display:none;margin-inline-end:auto}
+.hero-t{grid-area:text;align-self:center;padding:clamp(24px,4vw,60px) clamp(24px,6vw,96px) clamp(48px,7vw,100px)}
+.hloc{font:500 12px/1.4 var(--caps);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+.hero-ar{font:700 clamp(40px,4.2vw,60px)/1.2 var(--ar);color:var(--green);margin:0}
+.hero-t h1{font:400 clamp(44px,5.4vw,76px)/1.02 var(--serif);letter-spacing:-.01em;margin:6px 0 22px;color:var(--ink)}
+:root[dir=rtl] .hero-t h1{text-align:right}
+.hrole{font:500 13px/1.75 var(--caps);letter-spacing:.14em;text-transform:uppercase;margin:0}
+.hq{font:italic clamp(21px,2vw,27px)/1.45 var(--serif);color:#4a4843;margin:26px 0 30px;max-width:30ch}
+.hlinks{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0;font:500 12px/1.4 var(--caps);letter-spacing:.18em;text-transform:uppercase}
+.hlinks a{border-bottom:1px solid var(--green);padding-bottom:3px}
+.hlinks a:hover{text-decoration:none}
+:root[lang=ar] .hloc,:root[lang=ar] .hrole,:root[lang=ar] .hlinks{font-family:var(--ar);letter-spacing:0;text-transform:none;font-size:17px}
+:root[lang=ar] .hq{font:clamp(21px,2vw,26px)/1.7 var(--ar)}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;font:500 12px var(--caps);letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ink);border-radius:999px;padding:7px 14px}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav nav{position:absolute;inset-inline-end:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--rule);padding:8px 18px;z-index:5;min-width:210px;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.mnav nav a{display:block;padding:9px 0;color:var(--ink);font:500 12.5px var(--caps);letter-spacing:.14em;text-transform:uppercase}
+:root[lang=ar] .mnav nav a,:root[lang=ar] .mnav summary{font-family:var(--ar);letter-spacing:0;font-size:16px;text-transform:none}
+.clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:6px 0 26px}
+.clips figure{margin:0}
+.clips video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#e9e5dd}
+.clips figcaption{font:italic 15px/1.4 var(--serif);color:var(--soft);margin-top:8px}
+:root[lang=ar] .clips figcaption{font:15px/1.6 var(--ar)}
+.ints{margin:8px 0 40px;padding-bottom:34px;border-bottom:1px solid var(--rule)}
+.ints .ig{max-width:600px;margin:0 auto}
+.work .w a{color:inherit}
+.worked .k{font:500 12px/1.4 var(--caps);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+:root[lang=ar] .worked .k{font:16px var(--ar);letter-spacing:0}
+.ig svg{display:block;width:100%;height:auto;margin:10px 0 0}
+.ig text{font:16px var(--serif);fill:var(--ink)}
+.ig .ct{font:italic 17px var(--serif);fill:var(--green)}
+:root[lang=ar] .ig text{font:17px var(--ar)}
+:root[lang=ar] .ig .ct{font:700 17px var(--ar)}
+.igl{display:none;list-style:none;margin:16px 0 0;padding:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 18px}
+.igl li{display:flex;align-items:center;gap:10px;font-size:17px;line-height:1.3;padding:10px 0;border-top:1px solid var(--rule)}
+.igl i,.igk i{flex:0 0 auto;width:10px;height:10px;border-radius:50%;display:inline-block}
+.igk{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 0;font:500 12px/1.6 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.igk span{display:inline-flex;align-items:center;gap:8px}
+:root[lang=ar] .igk{font:15px var(--ar);letter-spacing:0}
+@media(max-width:600px){.ig{display:none}.igl{display:grid}}
+.unis{list-style:none;margin:6px 0 40px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px 30px}
+.unis li{display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid var(--rule)}
+.unis .lg{height:54px;display:flex;align-items:center}
+.unis img{max-height:50px;max-width:180px;width:auto;height:auto;filter:grayscale(1);opacity:.85}
+.unis .deg{font:italic 18px/1.35 var(--serif);color:var(--ink)}
+.unis .deg small{display:block;margin-top:6px;font:400 14.5px/1.45 var(--serif);font-style:normal;color:var(--soft)}
+.logos{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:24px 14px}
+.logos li{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center}
+.logos .lg{height:48px;width:100%;display:flex;align-items:center;justify-content:center}
+.logos img{max-height:48px;max-width:104px;width:auto;height:auto;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
+.logos li:hover img{filter:none;opacity:1}
+.logos .wm{font:600 15px var(--caps);letter-spacing:.14em;color:#4a4843;text-transform:uppercase}
+.logos .nm{font:500 10.5px/1.35 var(--caps);letter-spacing:.12em;text-transform:uppercase;color:#8d8a84}
+:root[dir=rtl] .worked .k{text-align:right}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(28px,6vw,110px);max-width:1180px;margin:0 auto;padding-block:clamp(48px,7vw,96px)}
+.side{position:sticky;top:24px;align-self:start}
+.side .h{font:400 21px var(--serif);color:var(--green);margin:0 0 10px}
+:root[lang=ar] .side .h{font:400 22px var(--ar)}
+.side a{display:block;color:#8d8a84;padding:3px 0;font:500 12.5px var(--caps);letter-spacing:.16em;text-transform:uppercase}
+.side a.on{color:var(--ink)}
+.book{max-width:720px}
+.lead{font:400 clamp(26px,2.5vw,33px)/1.4 var(--serif);margin:0 0 56px}
+:root[lang=ar] .lead{font:400 clamp(25px,2.4vw,31px)/1.8 var(--ar)}
+h2{font:400 21px/1.3 var(--caps);letter-spacing:.08em;text-transform:uppercase;margin:0 0 18px}
+:root[lang=ar] h2{font:700 25px/1.5 var(--ar);letter-spacing:0;text-transform:none}
+h3{font:500 12.5px/1.4 var(--caps);letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin:38px 0 4px}
+h3 .n{color:#9a968f;margin-inline-start:8px}
+:root[lang=ar] h3{font:700 18px/1.6 var(--ar);letter-spacing:0;text-transform:none}
+section{scroll-margin-top:20px;margin-bottom:84px}
+p{margin:0 0 20px}
+.drop::first-letter{float:left;font:400 74px/.82 var(--serif);color:var(--green);margin:6px 10px 0 0}
+:root[lang=ar] .drop::first-letter{float:none;font:inherit;color:inherit;margin:0}
+.pull{float:right;width:44%;margin:6px 0 20px 36px;text-align:center;font:italic 400 23px/1.5 var(--serif);color:#55524c}
+:root[dir=rtl] .pull{float:left;margin:6px 36px 20px 0}
+:root[lang=ar] .pull{font:400 24px/1.8 var(--ar)}
+.pull .q{display:block;font:400 64px/0.6 var(--serif);color:#c9c4ba;margin-bottom:12px}
+.pull small{display:block;margin-top:12px;font:400 13px/1.5 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:#9a968f}
+:root[lang=ar] .pull small{font:15px var(--ar);letter-spacing:0}
+.portrait{margin:34px 0 30px}
+.portrait img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 70%;display:block;background:#eee}
+.portrait figcaption{font:italic 15px/1.4 var(--serif);color:var(--soft);margin-top:9px}
+:root[lang=ar] .portrait figcaption{font:15px/1.6 var(--ar)}
+.route{overflow:hidden;overflow-wrap:anywhere;margin:30px 0 0;font:500 12px/2 var(--caps);letter-spacing:.18em;text-transform:uppercase;color:#8d8a84}
+.route b{font-weight:500;color:var(--gold);margin:0 6px}
+:root[lang=ar] .route{font:16px/2 var(--ar);letter-spacing:0}
+.sig{display:flex;align-items:center;gap:22px;margin:26px 0 0}
+.sig .ar{font:700 clamp(46px,5vw,64px)/1 var(--ruqaa);color:var(--green)}
+.sig .line{flex:1;height:1px;background:var(--rule)}
+.orn{display:block;width:100%;height:34px;margin:8px 0 72px}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:14px 0;border-top:1px solid var(--rule);text-align:left}
+.pubs .t{display:block;font-style:italic;line-height:1.45}
+.pubs .v{display:block;font-size:16px;line-height:1.5;color:var(--soft);margin-top:3px}
+.pubs .v a{overflow-wrap:anywhere}
+.work{list-style:none;margin:0;padding:0}
+.work li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:4px 22px;padding:16px 0;border-top:1px solid var(--rule)}
+.work .y{font:500 12.5px/2.1 var(--caps);letter-spacing:.14em;color:var(--gold);white-space:nowrap;text-transform:uppercase}
+.work .w{display:block;font-weight:500}
+.work .d{display:block;font-size:17px;color:var(--soft)}
+.essays a.e{display:block;padding:20px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);color:var(--ink)}
+.essays a.e:hover{text-decoration:none}
+.essays a.e:hover .et{color:var(--green)}
+.essays .et{display:block;font:400 27px/1.3 var(--serif)}
+.essays .ed{display:block;font-size:17px;color:var(--soft);margin-top:6px}
+.essays .em{display:block;font:500 12px/1.4 var(--caps);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+:root[lang=ar] .essays .em{font:15px var(--ar);letter-spacing:0}
+footer{border-top:1px solid var(--rule);padding-block:44px;text-align:center;color:var(--soft);font-size:16px}
+footer .ar{font:700 30px var(--ruqaa);color:var(--green);display:block;margin-bottom:8px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "img" "text";grid-template-rows:auto auto auto;min-height:0}header.hero-head{justify-content:space-between;flex-wrap:nowrap;gap:8px;background:#f6f2ea;padding:12px max(4vw,16px)}.hero-head .lang{margin-inline-start:auto}.hero-head .brand{display:flex}nav.top{display:none}.mnav{display:block}.hero-img img{height:auto;aspect-ratio:4/5;max-height:min(76vh,620px);object-position:50% 18%}.hero-t{padding:34px max(5vw,16px) 48px}.layout{grid-template-columns:minmax(0,1fr)}.side{display:none}:root .pull,:root[dir=rtl] .pull{float:none;width:auto;margin:10px 0 28px}}
+@media(max-width:600px){body{font-size:18.5px}.hero-head .lang button{padding:6px 5px}.mnav summary{padding:7px 11px}.hero-head .b-en{font-size:10px;letter-spacing:.18em}header{padding-block:12px}.brand img{width:32px;height:32px}.clips{gap:10px}.work li{grid-template-columns:minmax(0,1fr)}.work .y{line-height:1.4}.essays .et{font-size:24px}}
+</style>
+<meta property="og:title" content="Muath E. Basheer">
+<meta property="og:description" content="Muath E. Basheer, researcher at Université Paris-Panthéon-Assas and UCLouvain, works on how people decide inside supply chains, with field work in Jordan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/portrait_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<div class="hero" id="top">
+  <figure class="hero-img"><img src="img/portrait_hero.jpg" alt="" id="heroImg"></figure>
+  <header class="hero-head">
+    <a class="brand" href="#top"><span class="b-ar" lang="ar">معاذ بشير</span><span class="b-en" id="brand" lang="en">Muath E. Basheer</span></a>
+    <nav class="top" id="topnav"></nav>
+    <span class="lang" role="group" aria-label="Language" id="langs"></span>
+    <details class="mnav" id="mnav"><summary id="mnavS"></summary><nav id="mnavL"></nav></details>
+  </header>
+  <div class="hero-t">
+    <p class="hloc" id="hloc"></p>
+    <p class="hero-ar" lang="ar">معاذ بشير</p>
+    <h1 lang="en" dir="ltr">Muath E. Basheer</h1>
+    <p class="hrole" id="hrole"></p>
+    <p class="hq" id="hq"></p>
+    <p class="hlinks" id="hlinks"></p>
+  </div>
+</div>
+
+<div class="layout pad">
+  <aside class="side">
+    <p class="h" id="sideH"></p>
+    <nav id="sidenav"></nav>
+  </aside>
+
+  <main class="book">
+    <p class="lead" id="lead"></p>
+
+    <section id="biography">
+      <h2 data-k="bioH"></h2>
+      <p id="b1" class="drop"></p>
+      <blockquote class="pull"><span class="q">“</span><span id="quote"></span><small id="quoteBy"></small></blockquote>
+      <p id="b2"></p>
+      <p id="b3"></p>
+      <figure class="portrait"><img src="img/budapest_wide.jpg" alt="" id="portrait"><figcaption id="portraitCap"></figcaption></figure>
+      <p id="b4"></p>
+      <p id="b5"></p>
+      <p class="route" id="route"></p>
+      <div class="sig"><span class="ar" lang="ar">معاذ بشير</span><span class="line"></span></div>
+    </section>
+
+    <svg class="orn" viewBox="0 0 720 34" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><g id="star"><path d="M0,-13 L4,-4 L13,0 L4,4 L0,13 L-4,4 L-13,0 L-4,-4Z" fill="none" stroke="#a88a4e" stroke-width="1"/><path d="M-9,-9 L9,-9 L9,9 L-9,9Z" fill="none" stroke="#a88a4e" stroke-width="1"/></g></defs>
+      <line x1="0" y1="17" x2="318" y2="17" stroke="#e6e2da"/><line x1="402" y1="17" x2="720" y2="17" stroke="#e6e2da"/>
+      <use href="#star" x="330" y="17" opacity=".55"/><use href="#star" x="360" y="17"/><use href="#star" x="390" y="17" opacity=".55"/>
+    </svg>
+
+
+
+    <section id="affiliations">
+      <h2 data-k="affH"></h2>
+      <div class="worked" lang="en" dir="ltr"><p class="k" id="uniH"></p><ul class="unis"><li><span class="lg"><img src="img/logos/kuleuven.png" alt="KU Leuven" loading="lazy"></span><span class="deg">M.Sc. Industrial Engineering<small>KU Leuven · Quantitative methods for decision-making · 2025</small></span></li><li><span class="lg"><img src="img/logos/uclouvain.svg" alt="UCLouvain" loading="lazy"></span><span class="deg">M.Sc. Industrial Engineering · PhD candidate<small>UCLouvain · Supply chains and operations strategy · CORE/LIDAM</small></span></li><li><span class="lg"><img src="img/logos/assas.svg" alt="Université Paris-Panthéon-Assas" loading="lazy"></span><span class="deg">PhD candidate in Behavioural Decision Science<small>Université Paris-Panthéon-Assas · LARGEPA · France Excellence PhD scholar</small></span></li></ul><p class="k" id="workedH"></p><ul class="logos"><li><span class="lg"><img src="img/logos/zoonexa.png" alt="Zoonexa" loading="lazy"></span><span class="nm">Zoonexa</span></li><li><span class="lg"><img src="img/logos/coe.svg" alt="Council of Europe" loading="lazy"></span><span class="nm">Council of Europe</span></li><li><span class="lg"><img src="img/logos/undp.svg" alt="UNDP" loading="lazy"></span><span class="nm">UNDP</span></li><li><span class="lg"><img src="img/logos/ilo.svg" alt="ILO" loading="lazy"></span><span class="nm">ILO</span></li><li><span class="lg"><img src="img/logos/mercy.png" alt="Mercy Corps" loading="lazy"></span><span class="nm">Mercy Corps</span></li><li><span class="lg"><img src="img/logos/nef.png" alt="Near East Foundation" loading="lazy"></span><span class="nm">Near East Foundation</span></li><li><span class="lg"><img src="img/logos/dfl.jpg" alt="Daughters for Life" loading="lazy"></span><span class="nm">Daughters for Life</span></li><li><span class="lg"><img src="img/logos/voicify.png" alt="VOICIFY" loading="lazy"></span><span class="nm">VOICIFY</span></li><li><span class="lg"><img src="img/logos/ecre.png" alt="ECRE" loading="lazy"></span><span class="nm">ECRE</span></li><li><span class="lg"><img src="img/logos/vw.svg" alt="Volkswagen" loading="lazy"></span><span class="nm">Volkswagen</span></li><li><span class="lg"><img src="img/logos/atlascopco.svg" alt="Atlas Copco" loading="lazy"></span><span class="nm">Atlas Copco</span></li><li><span class="lg"><img src="img/logos/dhl.svg" alt="DHL" loading="lazy"></span><span class="nm">DHL</span></li><li><span class="lg"><img src="img/logos/iba.svg" alt="IBA" loading="lazy"></span><span class="nm">IBA</span></li><li><span class="lg"><img src="img/logos/celebratix.svg" alt="Celebratix" loading="lazy" style="max-width:88px"></span><span class="nm">Celebratix</span></li></ul></div>
+    </section>
+    <section id="research">
+      <h2 data-k="resH"></h2><div class="ints"><h3 data-k="intH"></h3><p id="int0"></p><div class="ig" id="ig"></div><ul class="igl" id="igl"></ul><p class="igk" id="igk"></p></div>
+      <p id="r1"></p>
+      <p id="r2"></p>
+      
+      <div id="pubs"></div>
+    </section>
+
+    <section id="talks">
+      <h2 data-k="talksH"></h2>
+      <p id="tk0"></p>
+      <div class="clips"><figure><video src="img/reel-assas.mp4" poster="img/reel-assas.jpg" muted loop playsinline autoplay controls preload="metadata"></video><figcaption id="rc1"></figcaption></figure><figure><video src="img/reel-ucl.mp4" poster="img/reel-ucl.jpg" muted loop playsinline autoplay controls preload="metadata"></video><figcaption id="rc2"></figcaption></figure></div>
+      <ul class="work" id="talklist"></ul>
+    </section>
+
+    <section id="practice">
+      <h2 data-k="workH"></h2>
+      <p id="w0"></p>
+      <ul class="work" id="worklist"></ul>
+    </section>
+
+    <section id="writing" class="essays">
+      <h2 data-k="writeH"></h2>
+      <p id="wr0"></p>
+      <a class="e" href="writing/the-first-no.html"><span class="et" lang="en" dir="ltr">The first no</span><span class="ed" id="ed1"></span><span class="em" id="em1"></span></a>
+      <a class="e" href="writing/a-bet-and-a-verdict.html" style="border-top:0"><span class="et" lang="en" dir="ltr">A bet and a verdict</span><span class="ed" id="ed2"></span><span class="em" id="em2"></span></a>
+    </section>
+
+    
+
+    <section id="contact">
+      <h2 data-k="contactH"></h2>
+      <p id="c1"></p>
+      <p><a href="mailto:Muath.Basheer@assas-universite.org"><bdi dir="ltr">Muath.Basheer@assas-universite.org</bdi></a><br>
+      <a href="https://www.linkedin.com/in/muathbasheer">LinkedIn</a> · <a href="https://orcid.org/0000-0003-0266-1091">ORCID</a></p>
+    </section>
+  </main>
+</div>
+
+<footer class="pad"><span class="ar" lang="ar">معاذ بشير</span><span id="foot"></span></footer>
+
+<script>
+{
+const NAV_IDS=['biography','research','talks','practice','writing'],SIDE_IDS=['biography','affiliations','research','talks','practice','writing','contact'];
+const IG=[0,0,0,1,1,2,2,2],IGC=['#1f5e52','#a88a4e','#2b2b2b'];
+const T={
+en:{dir:'ltr',name:'Muath E. Basheer',nav:['About','Research','Talks','Practice','Writing'],menu:'Menu',contact:'Contact',side:'About Muath',
+ lead:'He found that question in the places where things are made, moved and traded.',role:['Doctoral researcher, behavioural decision science','Université Paris-Panthéon-Assas · UCLouvain'],hq:'Why do people agree to one thing, and then do another?',talksH:'Talks and teaching',tk0:'Where he has presented his research and taught.',affH:'Affiliations',
+ talks:[['2026','Université Paris-Panthéon-Assas, Paris','Presentation of his PhD research.'],['2026','Al Hussein Technical University, Amman','Twenty hours of lectures and laboratory sessions on decision biases, algorithmic advice and the design of contracts.'],['2026','VSSCM, Vietnam','An earlier version of “When Does Shelf Life Create Value?”.'],['2026','ISIML, Kénitra, Morocco','“Which Data Are Worth Digitising?”, accepted paper.'],['2024','UCLouvain','Contract farming in Jordan’s olive oil supply chain.']],
+ bioH:'A short biography',
+ b1:'Muath E. Basheer is Jordanian, of Palestinian origin, from Jerusalem, and the eldest child, with three younger sisters. Belgium is where he learned his trade. He studied industrial engineering at KU Leuven and at UCLouvain, and finished both master’s degrees with distinction.',
+ quote:'We can design the rules that shape our decisions.',quoteBy:'From his talk at Assas, 2026',
+ b2:'His first years of work were spent where goods actually move. He worked on warehouses in Antwerp with Atlas Copco, on suppliers and delivery routes in Berlin with Volkswagen Commercial Vehicles, and in logistics with DHL; at Brussels Airport he earned one of the highest marks in the IATA dangerous goods course. Later came production planning at IBA near Brussels, and the opening of the Arab market for Celebratix, an Amsterdam company.',
+ b3:'Another thread ran alongside the engineering. The Council of Europe selected him to represent his country at a training on the inclusion of young refugees, at the European Youth Centre in Budapest. Training courses in Portugal and in Italy followed. In time he crossed to the other side of the room, and trained young people himself, for the Council of Europe and for VOICIFY. He is also a member of the General Assembly of the Daughters for Life Foundation.',
+ cap:'At the European Youth Centre of the Council of Europe, Budapest.',
+ b4:'That thread led him back to the region. With Mercy Corps and the Near East Foundation he studied markets under crisis, including the trade links between Jordan and Syria. He has worked with the International Labour Organization and the United Nations, and since 2025 with the United Nations Development Programme in Jordan: from the wool cooperatives of Karak and the producers of the Badia to the fishing harbour of Aqaba.',
+ b5:'Today he is a doctoral researcher at Université Paris-Panthéon-Assas and UCLouvain, on a France Excellence scholarship from the French Ministry for Europe and Foreign Affairs, and a visiting researcher at SKEMA Business School. He is also co-founder and CEO of Zoonexa, which brings livestock and poultry technology to farms across the Middle East and North Africa. He lives in Paris.',
+ route:['Amman','Leuven','Antwerp','Berlin','Brussels','Budapest','Paris'],
+ intH:'Interests',int0:'Eight fields meet in his work. At the centre sits one question: how do contracts hold when people, and the machines that advise them, are biased?',ictr:['Contracts,','biases and','algorithms'],igr:['Behaviour','Economics','Operations'],ints:[['Decision','science'],['Behavioural','science'],['Human–AI','interaction'],['Game','theory'],['Contract','theory'],['Supply chain','coordination'],['Operations','strategy'],['Industrial','engineering']],
+ resH:'Research',
+ r1:'His thesis, “Contracts, Biases, and Algorithms”, asks how supply chain contracts hold up when buyers and suppliers rely on advice from algorithms, and when every party, the algorithm included, carries its own bias.',
+ r2:'He works under the supervision of Professor Pierre Féniès at Assas, Professor Per J. Agrell at UCLouvain and Professor Xavier Brusset at SKEMA. His papers, published and in progress:',
+ groups:{peer:'Peer-reviewed',acc:'Invited and accepted',rev:'Under review',conf:'Conference papers under review',wp:'Working papers'},
+ workH:'Practice',w0:'Alongside research, he builds models, reports and programmes with partners in the field. Reports written for partners are shared on request.',
+ work:[['Now','Zoonexa, co-founder and CEO','Livestock and poultry technology for farms across the Middle East and North Africa.'],['2025–26','Operating and financial model, Permanent Exhibition of Badia and Rural Products','For UNDP Jordan; presented to the Minister of Agriculture.'],['2025–26','Fisheries and coastal livelihoods in Aqaba','Value chain analysis for UNDP Jordan.'],['2025–26','Wool value chain, Karak','Cooperative appraisal and cost recovery for UNDP Jordan.'],['2025–26','Refugee-inclusive markets','Market systems and crisis analysis with Mercy Corps, including links with Syria.'],['2025–26','Business associations','With the Near East Foundation, alongside ten grassroots business associations.']],
+ writeH:'Writing',wr0:'Short essays on why people decide the way they do, written for readers outside the field.',
+ ed1:'Why a guest refuses food he wants, and why the host keeps insisting.',em1:'Essay · everyday games',ed2:'Why leaving something is so much harder than choosing it was.',em2:'Essay · life decisions',workedH:'Organisations and companies',uniH:'Universities',rc0:'Muath E. Basheer.',rc1:'Presenting his PhD research at Université Paris-Panthéon-Assas, 2026.',rc2:'Presenting his paper on contract farming in Jordan’s olive oil supply chain, UCLouvain, 2024.',
+ fieldH:'Field work',
+ f1:'With UNDP Jordan he designed the operating and financial model of the Permanent Exhibition of Badia and Rural Products, presented to the Minister of Agriculture, and studied the value chains of fisheries and coastal livelihoods in Aqaba.',
+ f2:'With Mercy Corps he worked on refugee-inclusive markets and on links with Syria, and with the Near East Foundation alongside ten grassroots business associations.',
+ teachH:'Teaching',
+ t1:'In November 2026 he taught twenty hours of lectures and laboratory sessions at Al Hussein Technical University in Amman, on decision biases, algorithmic advice and the design of contracts.',
+ contactH:'Contact',c1:'For research, teaching and field collaboration, he can be reached at his university address.',
+ foot:'Paris · Brussels · Amman',bcap:'Presenting his research at Université Paris-Panthéon-Assas, 2026.',
+ alt:{hero:'Portrait of Muath E. Basheer',portrait:'Muath leaning on the sign of the European Youth Centre in Budapest'}},
+fr:{dir:'ltr',name:'Muath E. Basheer',nav:['À propos','Recherche','Conférences','Pratique','Écrits'],menu:'Menu',contact:'Contact',side:'À propos',
+ lead:'Il a trouvé cette question là où les choses se fabriquent, circulent et s’échangent.',role:['Doctorant en sciences de la décision comportementales','Université Paris-Panthéon-Assas · UCLouvain'],hq:'Pourquoi accepte-t-on une chose, pour en faire une autre ?',talksH:'Conférences et enseignement',tk0:'Là où il a présenté ses recherches et enseigné.',affH:'Affiliations',
+ talks:[['2026','Université Paris-Panthéon-Assas, Paris','Présentation de ses recherches doctorales.'],['2026','Al Hussein Technical University, Amman','Vingt heures de cours et de travaux pratiques sur les biais de décision, le conseil algorithmique et la conception des contrats.'],['2026','VSSCM, Vietnam','Une première version de « When Does Shelf Life Create Value? ».'],['2026','ISIML, Kénitra, Maroc','« Which Data Are Worth Digitising? », communication acceptée.'],['2024','UCLouvain','L’agriculture contractuelle dans la filière oléicole jordanienne.']],
+ bioH:'Courte biographie',
+ b1:'Muath E. Basheer est jordanien, d’origine palestinienne, de Jérusalem, et l’aîné, avec trois sœurs plus jeunes. C’est en Belgique qu’il a appris son métier : il a étudié l’ingénierie industrielle à la KU Leuven et à l’UCLouvain, et obtenu ses deux masters avec distinction.',
+ quote:'Nous pouvons concevoir les règles qui façonnent nos décisions.',quoteBy:'Extrait de sa conférence à Assas, 2026',
+ b2:'Ses premières années de travail se sont passées là où les marchandises circulent vraiment : des entrepôts à Anvers avec Atlas Copco, des fournisseurs et des tournées à Berlin avec Volkswagen Véhicules Utilitaires, la logistique avec DHL ; à l’aéroport de Bruxelles, il a obtenu l’une des meilleures notes du cours IATA sur les marchandises dangereuses. Puis la planification de production chez IBA près de Bruxelles, et l’ouverture du marché arabe pour Celebratix, une entreprise d’Amsterdam.',
+ b3:'Un autre fil courait à côté de l’ingénierie. Le Conseil de l’Europe l’a choisi pour représenter son pays à une formation sur l’inclusion des jeunes réfugiés, au Centre européen de la jeunesse de Budapest. Suivirent des formations au Portugal et en Italie. Avec le temps, il est passé de l’autre côté de la salle et a lui-même formé des jeunes, pour le Conseil de l’Europe et pour VOICIFY. Il est aussi membre de l’Assemblée générale de la Daughters for Life Foundation.',
+ cap:'Au Centre européen de la jeunesse du Conseil de l’Europe, Budapest.',
+ b4:'Ce fil l’a ramené dans la région. Avec Mercy Corps et la Near East Foundation, il a étudié les marchés en temps de crise, dont les liens commerciaux entre la Jordanie et la Syrie. Il a travaillé avec l’Organisation internationale du travail et les Nations unies, et depuis 2025 avec le Programme des Nations unies pour le développement en Jordanie : des coopératives de laine de Karak et des producteurs de la Badia jusqu’au port de pêche d’Aqaba.',
+ b5:'Il est aujourd’hui doctorant à l’Université Paris-Panthéon-Assas et à l’UCLouvain, boursier France Excellence du ministère de l’Europe et des Affaires étrangères, et chercheur invité à SKEMA Business School. Il est aussi cofondateur et directeur général de Zoonexa, qui apporte des technologies d’élevage et d’aviculture aux fermes du Moyen-Orient et d’Afrique du Nord. Il vit à Paris.',
+ route:['Amman','Louvain','Anvers','Berlin','Bruxelles','Budapest','Paris'],
+ intH:'Intérêts',int0:'Huit domaines se croisent dans son travail. Au centre, une seule question : comment les contrats tiennent-ils quand les personnes, et les machines qui les conseillent, sont biaisées ?',ictr:['Contrats,','biais et','algorithmes'],igr:['Comportement','Économie','Opérations'],ints:[['Science de','la décision'],['Sciences','comportementales'],['Interaction','humain–IA'],['Théorie','des jeux'],['Théorie','des contrats'],['Coordination des chaînes','d’approvisionnement'],['Stratégie','des opérations'],['Génie','industriel']],
+ resH:'Recherche',
+ r1:'Sa thèse, « Contrats, biais et algorithmes », étudie la tenue des contrats d’approvisionnement lorsque acheteurs et fournisseurs s’appuient sur les conseils d’algorithmes, et que chaque acteur, l’algorithme compris, porte son propre biais.',
+ r2:'Il travaille sous la direction du professeur Pierre Féniès à Assas, du professeur Per J. Agrell à l’UCLouvain et du professeur Xavier Brusset à SKEMA. Ses articles, publiés et en cours :',
+ groups:{peer:'Articles évalués par les pairs',acc:'Invités et acceptés',rev:'En évaluation',conf:'Communications en évaluation',wp:'Documents de travail'},
+ workH:'Pratique',w0:'À côté de la recherche, il conçoit des modèles, des rapports et des programmes avec des partenaires de terrain. Les rapports rédigés pour des partenaires sont communiqués sur demande.',
+ work:[['Auj.','Zoonexa, cofondateur et directeur général','Technologies d’élevage et d’aviculture pour les fermes du Moyen-Orient et d’Afrique du Nord.'],['2025–26','Modèle opérationnel et financier, Exposition permanente des produits ruraux et de la Badia','Pour le PNUD Jordanie ; présenté au ministre de l’Agriculture.'],['2025–26','Pêche et moyens de subsistance côtiers à Aqaba','Analyse de chaîne de valeur pour le PNUD Jordanie.'],['2025–26','Filière laine, Karak','Évaluation de coopérative et recouvrement des coûts pour le PNUD Jordanie.'],['2025–26','Marchés inclusifs pour les réfugiés','Analyse des systèmes de marché et des crises avec Mercy Corps, dont les liens avec la Syrie.'],['2025–26','Associations professionnelles','Avec la Near East Foundation, aux côtés de dix associations professionnelles locales.']],
+ writeH:'Écrits',wr0:'De courts essais sur nos manières de décider, écrits pour des lecteurs hors du domaine.',
+ ed1:'Pourquoi l’invité refuse un repas qu’il veut, et pourquoi l’hôte insiste. En anglais.',em1:'Essai · jeux du quotidien',ed2:'Pourquoi quitter quelque chose est bien plus dur que de l’avoir choisi. En anglais.',em2:'Essai · décisions de vie',workedH:'Organisations et entreprises',uniH:'Universités',rc0:'Muath E. Basheer.',rc1:'Présentation de ses recherches doctorales à l’Université Paris-Panthéon-Assas, 2026.',rc2:'Présentation de son article sur l’agriculture contractuelle dans la filière oléicole jordanienne, UCLouvain, 2024.',
+ fieldH:'Terrain',
+ f1:'Avec le PNUD Jordanie, il a conçu le modèle opérationnel et financier de l’Exposition permanente des produits ruraux et de la Badia, présenté au ministre de l’Agriculture, et étudié les chaînes de valeur de la pêche et des moyens de subsistance côtiers à Aqaba.',
+ f2:'Avec Mercy Corps, il a travaillé sur des marchés inclusifs pour les réfugiés et sur les liens avec la Syrie ; avec la Near East Foundation, aux côtés de dix associations professionnelles locales.',
+ teachH:'Enseignement',
+ t1:'En novembre 2026, il a donné vingt heures de cours et de travaux pratiques à l’Al Hussein Technical University d’Amman, sur les biais de décision, le conseil algorithmique et la conception des contrats.',
+ contactH:'Contact',c1:'Pour la recherche, l’enseignement ou une collaboration de terrain, il est joignable à son adresse universitaire.',
+ foot:'Paris · Bruxelles · Amman',bcap:'Présentation de ses recherches à l’Université Paris-Panthéon-Assas, 2026.',
+ alt:{hero:'Portrait de Muath E. Basheer',portrait:'Muath appuyé sur le panneau du Centre européen de la jeunesse à Budapest'}},
+ar:{dir:'rtl',name:'معاذ بشير',nav:['نبذة','البحث','محاضرات','العمل التطبيقي','كتابات'],menu:'القائمة',contact:'للتواصل',side:'عن معاذ',
+ lead:'وجد هذا السؤال في الأماكن التي تُصنع فيها الأشياء وتُنقل وتُتداول.',role:['باحث دكتوراه في علم القرار السلوكي','جامعة باريس بانتيون أساس · جامعة لوفان الكاثوليكية'],hq:'لماذا نتّفق على أمرٍ، ثم نفعل غيره؟',talksH:'محاضرات وتدريس',tk0:'حيث قدّم أبحاثه ودرّس.',affH:'الجامعات والمؤسسات',
+ talks:[['2026','جامعة باريس بانتيون أساس، باريس','عرض بحث الدكتوراه.'],['2026','جامعة الحسين التقنية، عمّان','عشرون ساعة من المحاضرات والمختبرات حول تحيّزات القرار والنصيحة الخوارزمية وتصميم العقود.'],['2026','VSSCM، فيتنام','نسخة أولى من ورقة «متى تصنع مدة الصلاحية قيمة؟».'],['2026','ISIML، القنيطرة، المغرب','ورقة مقبولة: «أي البيانات تستحق الرقمنة؟».'],['2024','جامعة لوفان الكاثوليكية','الزراعة التعاقدية في سلسلة زيت الزيتون الأردني.']],
+ bioH:'سيرة موجزة',
+ b1:'معاذ بشير أردني من أصل فلسطيني، من القدس، وهو الابن الأكبر وله ثلاث أخوات. في بلجيكا تعلّم صنعته: درس الهندسة الصناعية في جامعة KU Leuven وجامعة لوفان الكاثوليكية UCLouvain، ونال درجتي الماجستير بامتياز.',
+ quote:'نستطيع أن نصمّم القواعد التي تُشكّل قراراتنا.',quoteBy:'من محاضرته في جامعة أساس، 2026',
+ b2:'قضى سنوات عمله الأولى حيث تتحرّك البضائع فعلاً: في مستودعات أنتويرب مع Atlas Copco، ومع الموردين وخطوط التوصيل في برلين مع فولكس فاغن للمركبات التجارية، وفي الخدمات اللوجستية مع DHL؛ وفي مطار بروكسل نال واحدة من أعلى العلامات في دورة IATA للبضائع الخطرة. ثم جاء تخطيط الإنتاج في شركة IBA قرب بروكسل، وفتح السوق العربية لشركة Celebratix في أمستردام.',
+ b3:'وكان إلى جانب الهندسة خيطٌ آخر. اختاره مجلس أوروبا ليمثّل بلده في تدريب عن دمج اللاجئين الشباب في المركز الأوروبي للشباب في بودابست، ثم تبعته دورات تدريبية في البرتغال وإيطاليا. ومع الوقت انتقل إلى الطرف الآخر من القاعة، فصار هو من يدرّب الشباب، لمجلس أوروبا ولمنظمة VOICIFY. وهو أيضاً عضو في الهيئة العامة لمؤسسة «بنات من أجل الحياة».',
+ cap:'في المركز الأوروبي للشباب التابع لمجلس أوروبا، بودابست.',
+ b4:'وأعاده هذا الخيط إلى المنطقة. مع ميرسي كور ومؤسسة الشرق الأدنى درس الأسواق في أوقات الأزمات، ومنها الروابط التجارية بين الأردن وسوريا. وعمل مع منظمة العمل الدولية والأمم المتحدة، ومنذ 2025 مع برنامج الأمم المتحدة الإنمائي في الأردن: من تعاونيات الصوف في الكرك ومنتجي البادية إلى ميناء الصيد في العقبة.',
+ b5:'وهو اليوم باحث دكتوراه في جامعة باريس بانتيون أساس وجامعة لوفان الكاثوليكية، بمنحة France Excellence من وزارة أوروبا والشؤون الخارجية الفرنسية، وباحث زائر في كلية SKEMA للأعمال. وهو أيضاً شريك مؤسس والرئيس التنفيذي لشركة Zoonexa التي توفّر تقنيات الثروة الحيوانية والدواجن للمزارع في الشرق الأوسط وشمال أفريقيا. يعيش في باريس.',
+ route:['عمّان','لوفن','أنتويرب','برلين','بروكسل','بودابست','باريس'],
+ intH:'اهتمامات',int0:'ثمانية حقول تلتقي في عمله، وفي قلبها سؤال واحد: كيف تصمد العقود حين يكون الناس، والآلات التي تنصحهم، متحيّزين؟',ictr:['العقود','والتحيّزات','والخوارزميات'],igr:['السلوك','الاقتصاد','العمليات'],ints:[['علم','القرار'],['العلوم','السلوكية'],['التفاعل بين الإنسان','والذكاء الاصطناعي'],['نظرية','الألعاب'],['نظرية','العقود'],['تنسيق','سلاسل التوريد'],['استراتيجية','العمليات'],['الهندسة','الصناعية']],
+ resH:'البحث',
+ r1:'تسأل أطروحته «العقود والتحيّزات والخوارزميات» كيف تصمد عقود التوريد حين يعتمد المشترون والموردون على نصائح الخوارزميات، ويحمل كل طرف، والخوارزمية منهم، تحيّزه الخاص.',
+ r2:'يعمل بإشراف البروفيسور Pierre Féniès في أساس، والبروفيسور Per J. Agrell في UCLouvain، والبروفيسور Xavier Brusset في SKEMA. أوراقه المنشورة وقيد العمل (بالإنجليزية):',
+ groups:{peer:'منشورة ومحكّمة',acc:'مدعوّة ومقبولة',rev:'قيد التحكيم',conf:'أوراق مؤتمرات قيد التحكيم',wp:'أوراق عمل'},
+ workH:'العمل التطبيقي',w0:'إلى جانب البحث، يبني نماذج وتقارير وبرامج مع شركاء في الميدان. التقارير المكتوبة للشركاء متاحة عند الطلب.',
+ work:[['الآن','Zoonexa، شريك مؤسس ورئيس تنفيذي','تقنيات الثروة الحيوانية والدواجن للمزارع في الشرق الأوسط وشمال أفريقيا.'],['2025–26','النموذج التشغيلي والمالي للمعرض الدائم لمنتجات البادية والريف','لبرنامج الأمم المتحدة الإنمائي في الأردن، وعُرض على وزير الزراعة.'],['2025–26','الصيد وسبل العيش الساحلية في العقبة','تحليل سلسلة القيمة لبرنامج الأمم المتحدة الإنمائي في الأردن.'],['2025–26','سلسلة قيمة الصوف، الكرك','تقييم تعاونية واسترداد التكاليف لبرنامج الأمم المتحدة الإنمائي في الأردن.'],['2025–26','أسواق تشمل اللاجئين','تحليل أنظمة السوق والأزمات مع ميرسي كور، ومنها الروابط مع سوريا.'],['2025–26','جمعيات الأعمال','مع مؤسسة الشرق الأدنى، إلى جانب عشر جمعيات أعمال محلية.']],
+ writeH:'كتابات',wr0:'مقالات قصيرة عن الطريقة التي يتّخذ بها الناس قراراتهم، مكتوبة لقرّاء من خارج الاختصاص.',
+ ed1:'لماذا يرفض الضيف طعاماً يريده، ولماذا يصرّ المضيف.',em1:'مقال · بالإنجليزية',ed2:'لماذا يكون الترك أصعب بكثير من الاختيار.',em2:'مقال · بالإنجليزية',workedH:'منظمات وشركات',uniH:'الجامعات',rc0:'معاذ بشير.',rc1:'يعرض بحث الدكتوراه في جامعة باريس بانتيون أساس، 2026.',rc2:'يعرض ورقته عن الزراعة التعاقدية في سلسلة زيت الزيتون الأردني، جامعة لوفان، 2024.',
+ fieldH:'العمل الميداني',
+ f1:'مع برنامج الأمم المتحدة الإنمائي في الأردن صمّم النموذج التشغيلي والمالي للمعرض الدائم لمنتجات البادية والريف، وعرضه على وزير الزراعة، ودرس سلاسل القيمة في الصيد وسبل العيش الساحلية في العقبة.',
+ f2:'ومع ميرسي كور عمل على أسواق تشمل اللاجئين وعلى الروابط مع سوريا، ومع مؤسسة الشرق الأدنى إلى جانب عشر جمعيات أعمال محلية.',
+ teachH:'التدريس',
+ t1:'في تشرين الثاني/نوفمبر 2026 قدّم عشرين ساعة من المحاضرات والمختبرات في جامعة الحسين التقنية في عمّان، حول تحيّزات القرار والنصيحة الخوارزمية وتصميم العقود.',
+ contactH:'للتواصل',c1:'للبحث أو التدريس أو التعاون الميداني، يمكن مراسلته على عنوانه الجامعي.',
+ foot:'باريس · بروكسل · عمّان',bcap:'يعرض بحثه في جامعة باريس بانتيون أساس، 2026.',
+ alt:{hero:'صورة معاذ بشير',portrait:'معاذ مستنداً إلى لافتة المركز الأوروبي للشباب في بودابست'}}
+};
+const ME='Basheer, M. E.';
+const PUBS=[
+ ['peer',[
+  [ME+' (2023)','Empirical Research on Supply Chain Coordination and Cooperation Mechanisms in Jordan’s Olive Oil Industry: Insights from Small-Scale Farmers','Proceedings of the 1st Jordanian Conference on Logistics in the Mashreq Region (JCLM1), pp. 7–32. Funded by the German Federal Ministry of Education and Research (BMBF).'],
+  ['Jum’a, L., and '+ME+' (2023)','Analysis of Warehouse Value-Added Services Using Pareto as a Quality Tool: A Case Study of a Third-Party Logistics Service Provider','Administrative Sciences, 13(2), 51.','https://doi.org/10.3390/admsci13020051','doi:10.3390/admsci13020051']]],
+ ['acc',[
+  [ME+' (2026)','Solutions without Owners: Where Small-Scale Users’ Problems Stop in a Single-Authority Marine Zone (Aqaba, Jordan)','Full manuscript invited after abstract selection, Environmental Policy and Governance, special issue “Oceans Policy and Governance in Transition”.'],
+  [ME+' (2026)','Which Data Are Worth Digitising? Value of Information Before the Cognitive Supply Chain','Accepted, Second International Symposium on Industrial Management and Logistics (ISIML 2026), Ibn Tofail University, Kénitra, Morocco.']]],
+ ['rev',[
+  [ME+', and Agrell, P. J. (2026)','Protection Quotas and Committed Capacity on Shared Warehousing Platforms','International Journal of Production Research.'],
+  [ME+' (2026)','Behavioral Capacity Contracting in On-Demand Warehousing: The Role of Entitlements','International Journal of Production Economics.'],
+  [ME+', and Féniès, P. (2026)','The Price of Planning Autonomy: Lost Margin from Dividing Shared Capacity in Engineer-to-Order Manufacturing','International Journal of Production Economics.'],
+  [ME+' (2026)','When Mandated Audits Crowd Out Referral Accountability: Disclosure Design for Supplier Compliance','Management & Sustainability: An Arab Review.'],
+  [ME+' (2026)','When Does Shelf Life Create Value? Market Boundaries in Jordan’s Coastal Economy','Management & Sustainability: An Arab Review. Earlier version presented at VSSCM 2026, Vietnam.'],
+  [ME+' (2026)','The Orphaned Trip: Assigning the Cost of Reaching Infrastructure in Government-Financed Development Programmes','Public Administration and Development.'],
+  [ME+' (2026)','Paying by the Head: A Piece Rate Set from an Assumed Rate of Work in a Donor-Funded Sheep-Shearing Scheme in Jordan','World Development Perspectives.'],
+  [ME+' (2026)','Who Can Pay after the Donor Leaves? Appraisal and Cost Recovery in a Cooperative Market Hall in Jordan','Journal of International Development.'],
+  [ME+', and Jum’a, L. (2026)','Designing the Cost-Recovery Boundary at Donor Exit: A Decision Analysis of a Rural Cooperative Commercialization Platform in Jordan','Journal of Enterprising Communities.']]],
+ ['conf',[
+  [ME+' (2026)','Pricing against Misperceived Buyer Bias','Competitive paper, IPSERA 2027, Bari, Italy.'],
+  [ME+' (2026)','Can Referrals Substitute for Formal Enforcement? Audience-Dependent Governance in Supply Contracts','Working paper, IPSERA 2027, Bari, Italy.']]],
+ ['wp',[
+  [ME+', Brusset, X., Agrell, P. J., and Féniès, P.','Pricing Against Reliance: Wholesale Contracts and Algorithmic Advice in the Behavioral Newsvendor Channel',''],
+  [ME+', Féniès, P., Brusset, X., and Agrell, P. J.','Wide Scope, Thin Supply: Supply Chain Certification as a Gate to Biodiversity Lending in Jordan',''],
+  [ME,'Present for the System, Absent for Its Users: Demand Articulation and Beneficiary-Level Function Gaps at the Founding of a Transition Intermediary',''],
+  [ME,'Does Reference-Price Informational Quality Change First-Sale Decisions?','Lab-in-the-field design with artisanal fishers in Aqaba, Jordan.']]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let L='en';
+function render(){
+ const t=T[L],r=document.documentElement;r.lang=L;r.dir=t.dir;
+ $('brand').textContent=T.en.name;
+ const lk=(ids,labels)=>labels.map((n,i)=>`<a href="#${ids[i]}">${esc(n)}</a>`).join('');
+ const side=[t.nav[0],t.affH].concat(t.nav.slice(1),[t.contact]);
+ $('topnav').innerHTML=lk(NAV_IDS,t.nav)+`<a class="contact" href="#contact">${esc(t.contact)}</a>`;
+ $('langs').innerHTML='<button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">عربي</button>';
+ document.querySelectorAll('.lang button').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.l===L));b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('mb-lang',L)}catch(e){}render()}});
+ $('mnavS').textContent=t.menu;$('mnavL').innerHTML=lk(SIDE_IDS,side);
+ $('mnavL').querySelectorAll('a').forEach(a=>a.onclick=()=>{$('mnav').open=false});
+ $('sideH').textContent=t.side;
+ $('sidenav').innerHTML=lk(SIDE_IDS,side);
+ $('hloc').textContent=t.foot;$('hrole').innerHTML=t.role.map(esc).join('<br>');$('hq').textContent=t.hq;
+ $('hlinks').innerHTML=`<a href="#research">${esc(t.nav[1])}</a><a href="#talks">${esc(t.nav[2])}</a><a href="#contact">${esc(t.contact)}</a>`;
+ $('heroImg').alt=t.alt.hero;
+ document.querySelectorAll('[data-k]').forEach(e=>e.textContent=t[e.dataset.k]);
+ ['lead','b1','b2','b3','b4','b5','quote','r1','r2','w0','int0','tk0','wr0','ed1','em1','ed2','em2','workedH','uniH','rc1','rc2','c1','foot'].forEach(k=>$(k).textContent=t[k]);
+ $('quoteBy').textContent=t.quoteBy;
+ $('portraitCap').textContent=t.cap;
+ $('route').innerHTML=t.route.map(esc).join('<b aria-hidden="true">·</b>');
+ $('portrait').alt=t.alt.portrait;
+ $('pubs').innerHTML=PUBS.map(([g,items])=>`<h3>${esc(t.groups[g])}<span class="n">${items.length}</span></h3><ul class="pubs">`+items.map(([a,ti,v,href,ht])=>`<li lang="en" dir="ltr"><span class="t">${esc(ti)}</span><span class="v">${esc(a)}${v?'. '+esc(v):''}${href?` <a href="${esc(href)}">${esc(ht)}</a>`:''}</span></li>`).join('')+'</ul>').join('');
+ const rows=a=>a.map(([y,w,d])=>`<li><span class="y">${esc(y)}</span><span><span class="w">${esc(w)}</span><span class="d">${esc(d)}</span></span></li>`).join('');
+ $('worklist').innerHTML=rows(t.work);$('talklist').innerHTML=rows(t.talks);
+ drawIG(t);
+ spy();
+}
+function drawIG(t){
+ const W=720,H=560,cx=360,cy=280,R=188,O=[];let s='';
+ for(let i=0;i<8;i++){const a=(-90+45*i)*Math.PI/180;O.push([cx+R*Math.cos(a),cy+R*Math.sin(a),Math.cos(a),Math.sin(a)])}
+ s+=`<polygon points="${O.map(o=>o[0].toFixed(1)+','+o[1].toFixed(1)).join(' ')}" fill="none" stroke="#a88a4e" stroke-opacity=".45" stroke-dasharray="2 6"/>`;
+ O.forEach(o=>s+=`<line x1="${cx}" y1="${cy}" x2="${o[0].toFixed(1)}" y2="${o[1].toFixed(1)}" stroke="#e6e2da" stroke-width="1.2"/>`);
+ const q=76,st=[];for(let k=0;k<16;k++){const an=k*22.5*Math.PI/180,r=k%2?q*1.0824:q*1.4142;st.push((cx+r*Math.cos(an)).toFixed(1)+','+(cy+r*Math.sin(an)).toFixed(1))}s+=`<polygon points="${st.join(' ')}" fill="#fff" stroke="#a88a4e" stroke-width="1.3"/>`;
+ t.ictr.forEach((w,i)=>s+=`<text class="ct" x="${cx}" y="${cy-22+i*24}" text-anchor="middle" dominant-baseline="middle">${esc(w)}</text>`);
+ O.forEach((o,i)=>{const c=IGC[IG[i]];s+=`<circle cx="${o[0].toFixed(1)}" cy="${o[1].toFixed(1)}" r="18" fill="${c}" fill-opacity=".12"/><circle cx="${o[0].toFixed(1)}" cy="${o[1].toFixed(1)}" r="9" fill="${c}" stroke="#fff" stroke-width="3"/>`;
+  const side=Math.abs(o[2])>0.9,an=side?(o[2]>0?'start':'end'):'middle',lx=side?o[0]+o[2]*30:o[0]+o[2]*52,ly=side?o[1]-4:o[1]+o[3]*46-(o[3]<-0.5?16:o[3]>0.5?-6:10);
+  t.ints[i].forEach((w,k)=>s+=`<text x="${lx.toFixed(1)}" y="${(ly+k*21).toFixed(1)}" text-anchor="${an}">${esc(w)}</text>`)});
+ $('ig').innerHTML=`<svg viewBox="0 0 ${W} ${H}" direction="ltr" role="img" aria-label="${esc(t.intH)}">${s}</svg>`;
+ $('igl').innerHTML=t.ints.map((w,i)=>`<li><i style="background:${IGC[IG[i]]}"></i>${esc(w.join(' '))}</li>`).join('');
+ $('igk').innerHTML=t.igr.map((g,i)=>`<span><i style="background:${IGC[i]}"></i>${esc(g)}</span>`).join('');
+}
+function spy(){const links=[...document.querySelectorAll('#sidenav a')];let cur=0;SIDE_IDS.forEach((id,i)=>{const s=$(id);if(s&&s.getBoundingClientRect().top<200)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))}
+addEventListener('scroll',spy,{passive:true});
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.clips video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}catch(e){}
+try{const s=localStorage.getItem('mb-lang');if(T[s])L=s}catch(e){}
+render();
+}
+</script>
+
+</body>
+</html>
