@@ -99,7 +99,7 @@ header.hero-head{grid-area:head;justify-content:flex-end;padding:20px clamp(20px
 .igk{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:14px 0 0;font:500 12px/1.6 var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 .igk span{display:inline-flex;align-items:center;gap:8px}
 :root[lang=ar] .igk{font:15px var(--ar);letter-spacing:0}
-@media(max-width:600px){.ig{display:none}.igl{display:grid}.igd{min-height:7.4em}}
+@media(max-width:600px){.ig{max-width:300px}.ig svg{margin:4px auto 0}.ig .nd text{display:none}.igl{display:grid}.igd{min-height:7.4em}}
 .unis{list-style:none;margin:6px 0 40px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px 30px}
 .unis li{display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid var(--rule)}
 .unis .lg{height:54px;display:flex;align-items:center}
@@ -146,8 +146,9 @@ p{margin:0 0 20px}
 .portrait img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 70%;display:block;background:#eee}
 .portrait figcaption{font:italic 15px/1.4 var(--serif);color:var(--soft);margin-top:9px}
 :root[lang=ar] .portrait figcaption{font:15px/1.6 var(--ar)}
-.route{overflow:hidden;overflow-wrap:anywhere;text-align:center;margin:40px 0 0;font:500 12px/2 var(--caps);letter-spacing:.18em;text-transform:uppercase;color:#8d8a84}
-.route b{font-weight:500;color:var(--gold);margin:0 6px}
+.route{overflow:hidden;text-align:center;margin:40px 0 0;font:500 12px/2 var(--caps);letter-spacing:.18em;text-transform:uppercase;color:#8d8a84}
+.route b{font-weight:500;color:var(--gold);margin:0 2px}
+.route span{white-space:nowrap}
 :root[lang=ar] .route{font:16px/2 var(--ar);letter-spacing:0}
 .sig{display:flex;justify-content:center;align-items:center;margin:26px 0 0}
 .sig .ar{font:700 clamp(46px,5vw,64px)/1 var(--ruqaa);color:var(--green)}
@@ -186,7 +187,7 @@ footer{border-top:1px solid var(--rule);padding-block:52px 60px;color:var(--soft
 .fin-n .ar{font:700 46px/1.1 var(--ruqaa);color:var(--green)}
 .fin-n i{flex:1;height:1px;background:var(--rule)}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "img" "text";grid-template-rows:auto auto auto;min-height:0}header.hero-head{justify-content:space-between;flex-wrap:nowrap;gap:8px;background:#f6f2ea;padding:12px max(4vw,16px)}.hero-head .lang{margin-inline-start:auto}.hero-head .brand{display:flex}nav.top{display:none}.mnav{display:block}.hero-img img{height:auto;aspect-ratio:4/5;max-height:min(76vh,620px);object-position:50% 18%}.hero-t{padding:34px max(5vw,16px) 48px}.layout,.fin{grid-template-columns:minmax(0,1fr)}.side,.fin>span{display:none}:root .pull,:root[dir=rtl] .pull{float:none;width:auto;margin:10px 0 28px}}
-@media(max-width:600px){.cmail b{display:none}body{font-size:18.5px}.hero-head .lang button{padding:6px 5px}.mnav summary{padding:7px 11px}.hero-head .b-en{font-size:10px;letter-spacing:.18em}header{padding-block:12px}.brand img{width:32px;height:32px}.clips{gap:10px}.work li{grid-template-columns:minmax(0,1fr)}.work .y{line-height:1.4}.essays .et{font-size:24px}}
+@media(max-width:600px){.cmail b{display:none}.logos .nm{font-size:11.5px}body{font-size:18.5px}.hero-head .lang button{padding:6px 5px}.mnav summary{padding:7px 11px}.hero-head .b-en{font-size:11px;letter-spacing:.16em}header{padding-block:12px}.brand img{width:32px;height:32px}.clips{gap:10px}.work li{grid-template-columns:minmax(0,1fr)}.work .y{line-height:1.4}.essays .et{font-size:24px}}
 </style>
 <link rel="preload" as="image" href="/img/muath-basheer.jpg" fetchpriority="high">
 <link rel="canonical" href="https://muathbasheer.com/fr/">
@@ -248,7 +249,7 @@ footer{border-top:1px solid var(--rule);padding-block:52px 60px;color:var(--soft
       <figure class="portrait"><img src="/img/budapest_wide.jpg" alt="Muath appuyé sur le panneau du Centre européen de la jeunesse à Budapest" id="portrait"><figcaption id="portraitCap">Au Centre européen de la jeunesse du Conseil de l’Europe, Budapest.</figcaption></figure>
       <p id="b4">Ce fil l’a ramené dans la région. Avec Mercy Corps et la Near East Foundation, il a étudié les marchés en temps de crise, dont les liens commerciaux entre la Jordanie et la Syrie. Il a travaillé avec l’Organisation internationale du travail et les Nations unies, et depuis 2025 avec le Programme des Nations unies pour le développement en Jordanie : des coopératives de laine de Karak et des producteurs de la Badia jusqu’au port de pêche d’Aqaba.</p>
       <p id="b5">Il vit aujourd’hui à Paris. Il est doctorant à l’Université Paris-Panthéon-Assas et à l’UCLouvain, boursier France Excellence du ministère de l’Europe et des Affaires étrangères, et doctorant invité à SKEMA Business School. En parallèle de sa recherche, il est cofondateur et directeur général de ZooNexa, qui apporte des technologies d’élevage et d’aviculture aux fermes du Moyen-Orient et d’Afrique du Nord.</p>
-      <p class="route" id="route">Paris<b aria-hidden="true">·</b>Louvain<b aria-hidden="true">·</b>Anvers<b aria-hidden="true">·</b>Berlin<b aria-hidden="true">·</b>Bruxelles<b aria-hidden="true">·</b>Budapest<b aria-hidden="true">·</b>Izmir<b aria-hidden="true">·</b>Amsterdam</p>
+      <p class="route" id="route"><span>Paris</span> <b aria-hidden="true">·</b> <span>Louvain</span> <b aria-hidden="true">·</b> <span>Anvers</span> <b aria-hidden="true">·</b> <span>Berlin</span> <b aria-hidden="true">·</b> <span>Bruxelles</span> <b aria-hidden="true">·</b> <span>Budapest</span> <b aria-hidden="true">·</b> <span>Izmir</span> <b aria-hidden="true">·</b> <span>Amsterdam</span></p>
       <div class="sig"><span class="ar" lang="ar">معاذ بشير</span><span class="line"></span></div>
     </section>
 
@@ -512,7 +513,7 @@ function render(){
  ['lead','b1','b2','b3','b4','b5','quote','r1','r2','w0','int0','tk0','wr0','ed1','em1','ed2','em2','ed3','em3','workedH','uniH','rc1','rc2','c1','foot'].forEach(k=>$(k).textContent=t[k]);
  $('quoteBy').textContent=t.quoteBy;
  $('portraitCap').textContent=t.cap;
- $('route').innerHTML=t.route.map(esc).join('<b aria-hidden="true">·</b>');
+ $('route').innerHTML=t.route.map(c=>`<span>${esc(c)}</span>`).join(' <b aria-hidden="true">·</b> ');
  $('portrait').alt=t.alt.portrait;
  $('pubs').innerHTML=PUBS.map(([g,items])=>`<h3>${esc(t.groups[g])}<span class="n">${items.length}</span></h3><ul class="pubs">`+items.map(([a,ti,v,L])=>`<li lang="en" dir="ltr"><span class="t">${esc(ti)}</span><span class="v">${esc(a)}${v?(a.endsWith('.')?' ':'. ')+esc(v):''}</span>${L?`<span class="pl">${L.map(([h,x])=>`<a href="${esc(h)}" rel="noopener">${esc(x)}</a>`).join('')}</span>`:''}</li>`).join('')+'</ul>').join('');
  const rows=a=>a.map(([y,w,d])=>`<li><span class="y">${esc(y)}</span><span><span class="w">${esc(w)}</span><span class="d">${esc(d)}</span></span></li>`).join('');
@@ -521,7 +522,7 @@ function render(){
  drawIG(t);
  spy();
 }
-let IGS=0;
+let IGS=0;const IGM=matchMedia('(max-width:600px)');IGM.addEventListener('change',()=>render());
 function drawIG(t){
  const W=760,H=600,cx=380,cy=300,R=198,O=[],LH=L==='ar'?31:24;let s='';
  for(let i=0;i<8;i++){const a=(-90+45*i)*Math.PI/180;O.push([cx+R*Math.cos(a),cy+R*Math.sin(a),Math.cos(a),Math.sin(a)])}
@@ -533,7 +534,8 @@ function drawIG(t){
   const side=Math.abs(o[2])>0.9,an=side?(o[2]>0?'start':'end'):'middle',lx=side?o[0]+o[2]*32:o[0]+o[2]*56,ly=side?o[1]-6:o[1]+o[3]*50-(o[3]<-0.5?20:o[3]>0.5?-6:12);
   t.ints[i].forEach((w,k)=>g+=`<text x="${lx.toFixed(1)}" y="${(ly-(L==='ar'&&o[3]<-0.5?8:0)+k*LH).toFixed(1)}" text-anchor="${an}">${esc(w)}</text>`);
   s+=g+'</g>'});
- $('ig').innerHTML=`<svg viewBox="-20 -10 ${W+40} ${H+20}" direction="ltr" aria-label="${esc(t.intH)}">${s}</svg>`;
+ const sm=IGM.matches,vb=sm?`${cx-R-36} ${cy-R-36} ${2*R+72} ${2*R+72}`:`-20 -10 ${W+40} ${H+20}`;
+ $('ig').innerHTML=`<svg viewBox="${vb}" direction="ltr" aria-label="${esc(t.intH)}">${s}</svg>`;
  $('igl').innerHTML=t.ints.map((w,i)=>`<li><button type="button" data-i="${i}"><i style="background:${IGC[IG[i]]}"></i>${esc(w.join(' '))}</button></li>`).join('');
  $('igk').innerHTML=t.igr.map((g,i)=>`<span><i style="background:${IGC[i]}"></i>${esc(g)}</span>`).join('');
  $('igh').textContent=t.igh;
