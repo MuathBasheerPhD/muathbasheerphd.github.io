@@ -47,6 +47,7 @@ person = {
     "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Université Paris-Panthéon-Assas", "url": "https://www.u-paris2.fr/"},
         {"@type": "CollegeOrUniversity", "name": "UCLouvain", "url": "https://uclouvain.be/"},
+        {"@type": "CollegeOrUniversity", "name": "SKEMA Business School", "description": "Visiting scholar"},
     ],
     "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "KU Leuven"},
@@ -143,7 +144,8 @@ for lang, sub in PATHS.items():
     page_url = URL + sub
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{m["desc"]}">', head0)
     head = head.replace('<title>Muath E. Basheer</title>', f'<title>{m["title"]}</title>')
-    extra = f'''<link rel="canonical" href="{page_url}">
+    extra = f'''<link rel="preload" as="image" href="/img/muath-basheer.jpg" fetchpriority="high">
+<link rel="canonical" href="{page_url}">
 {alternates()}
 <meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
