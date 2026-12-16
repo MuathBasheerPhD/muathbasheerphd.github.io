@@ -59,7 +59,6 @@ person = {
                  "description": "Livestock and poultry technology for farms in the Middle East and North Africa",
                  "sameAs": "https://www.linkedin.com/company/zoonexa-mena"},
     "award": ["France Excellence PhD scholarship (2025)", "DAAD scholarship (2019)"],
-    "nationality": {"@type": "Country", "name": "Jordan"},
     "knowsLanguage": ["ar", "en", "fr"],
     "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-0266-1091"},
     "sameAs": [
